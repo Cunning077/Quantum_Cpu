@@ -1,7 +1,13 @@
-import circuits as Circuits
+import service.circuits as Circuits
+import service.helper as helper
 import time
 import random
 
+from service.helper import check_factorable
+from service.helper import check_gcd
+import gui.runner as runner
+
+"""
 if __name__ == '__main__':
     print('Hi - this is an example of how a quantum cpu can be used to solve problems')
     print('This example is called grovers algorithm it is simple in practice but its the gateway to more complex problems')
@@ -31,17 +37,17 @@ if __name__ == '__main__':
     print(f'Quantum algorithm search time: {quantum_result}')
     run_long = input('Would you like to run a longer simulator (y,n)')
     if run_long.lower() == 'y':
-        print(f'param size: 14')
+        print(f'param size: 20')
         long_list = []
-        for i in range(14):
+        for i in range(16):
             long_list.append(i)
-        target = random.randint(1, 14)
+        target = random.randint(1, 16)
         print(f"target is {target}")
         start = time.perf_counter()
-        result = Circuits.grovers_algorithm(14, target)
+        result = Circuits.grovers_algorithm(16, target)
         quantum_result = time.perf_counter() - start
         index_r = int(result, 2)
-        print(f"The circuit choosed the {index_r} index, which is {long_list[index_r - 1]}")
+        print(f"The circuit choosed the {index_r} index")
         start = time.perf_counter()
         for i, item in enumerate(long_list):
             if i == target:
@@ -51,8 +57,34 @@ if __name__ == '__main__':
         print(f'Quantum algorithm search time: {quantum_result}')
 
 
+if __name__ == '__main__':
+    N = 91
+    even_factor = helper.check_factorable(N)
+    if not even_factor: 
+        print('not')
+        a, gcd = helper.choose_a(N)
+        if not gcd:
+            for i in range(20):
+                target = (N - 1).bit_length()
+                result = Circuits.shors_algorithm(target * 2, N, a, target)
+                print(result)
+        else:
+            print(gcd)
 
 
+        result = Circuits.grovers_algorithm(2, 4)
+    print(result)
+    index = int(result, 2) + 1
+    print(index)
 
-    
+"""
+
+if __name__ == '__main__':
+    N = 15
+    a, gcd = helper.choose_a(N)
+    target = (N-1).bit_length()
+    result = Circuits.shors_algorithm(target * 2, N, a, target)
+    app = runner.MainApp()
+    app.mainloop()
+        
     

@@ -1,24 +1,22 @@
 # Quantum CPU - Grovers Algorithm
 
-    an emulator/simulator for a 30 quibit quantum cpu, currently configured to run grovers algorithm.
+    an emulator/simulator for a 30 quibit quantum cpu, currently configured to run grovers algorithm and Shor's algorithm .
 
-![TUI Interface](assets/image0.jpeg)
+![GUI Interface](assets/image2.png)
 
 ## Features
-
-    - modular design
-    - 8 gates from one quibit to two quibit gates
-    - tui interface for usage
-    - written program notes for learning resource
+- 2 Quantum Algorithms
+- GUI Interface
+- Lesson For Each Algorithm
+- Multiple Gates and QFT
 
 ## Grovers Algorithm
-    Quantum computing is an infant subject that still is growing and devoping and one of the most basic algorithms in computing is the grover algorithm.
-    It works by finding a index from a target of a list, it makes use of an oracle function which essentially just marks the amplitude to track. This in
-    practice doesnt actually necessarly find it itself or solve something but instead makes use of gates to show how a value can be marked which can later
-    solve problems. One thing to note is that grovers algorithm scales with paramaters, however due to a simulator running on computer hardware, scaling
-    isnt possible, so in most cases it is simply faster to use a classical algorithm then Grovers.
+Quantum computing is an infant subject that still is growing and devoping and one of the most basic algorithms in computing is the grover algorithm. It works by finding a index from a target of a list, it makes use of an oracle function which essentially just marks the amplitude to track. This in practice doesnt actually necessarly find it itself or solve something but instead makes use of gates to show how a value can be marked which can later solve problems. One thing to note is that grovers algorithm scales with paramaters, however due to a simulator running on computer hardware, scaling isnt possible, so in most cases it is simply faster to use a classical algorithm then Grovers.
 
 ![Grover Algorithm](assets/image1.jpeg)
+
+## Shor's Algorithm
+Shors algorithm is a mathematical procedure that can find the factor of a composite number faster than a classical search algorithm. On a computer it operates at a similiar speed but theoretically will operate faster on bigger numbers. Shors works by encoding a phase into the amplitudes which can be extracted to find the a factor of the number. Due to shors mathematic makeup it isnt as impacted by a vast number of qubits so it can reliably factor larger numbers.
 
 ## How to use
 
@@ -44,6 +42,6 @@
     	` python app.py` 
 
 
-## Final Notes
-    Make use of the notes and, look into the gates how they work and come up with you own algorithms, this project is for sure going to be continued but
-    for this session, grovers is a good point to stop. Thanks for reading and hope you enjoy
+
+
+
