@@ -18,6 +18,10 @@ Quantum computing is an infant subject that still is growing and devoping and on
 ## Shor's Algorithm
 Shors algorithm is a mathematical procedure that can find the factor of a composite number faster than a classical search algorithm. On a computer it operates at a similiar speed but theoretically will operate faster on bigger numbers. Shors works by encoding a phase into the amplitudes which can be extracted to find the a factor of the number. Due to shors mathematic makeup it isnt as impacted by a vast number of qubits so it can reliably factor larger numbers.
 
+## Why This
+I built this project during crescent ysws mainly because it gave me a emulator card, which at first i was just gonna do a computer cpu but thats boring and ive always been interested in quantum mechanics since AP phys c, so i though why not give it a try. I started by learning the basic gates which werent to difficult until i got the the multi gate functions i struggled finding a efficient way to implement them without costing alot of memory and resources. All in tho this project has been fun and ive gotten very good at this form of math.
+
+
 ## How to use
 
 1. Requirements
@@ -40,6 +44,11 @@ Shors algorithm is a mathematical procedure that can find the factor of a compos
 4. Run the program
     Use the command:
     	` python app.py` 
+
+## Other methods
+Under the releases page (https://github.com/Cunning077/Quantum_Cpu/releases/tag/QuantEm_V1.1_L) you can download an executable file which will run the program. 
+
+
 
 
 
